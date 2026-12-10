@@ -19,7 +19,7 @@
   "dependencies": {
     "@nut-tree-fork/nut-js": "^4.2.6",
     "qrcode": "^1.5.4",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "electron": "^45.1.0",
