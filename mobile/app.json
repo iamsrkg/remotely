@@ -55,7 +55,8 @@
         }
       ],
       "expo-screen-orientation",
-      "expo-secure-store"
+      "expo-secure-store",
+      "expo-status-bar"
     ],
     "backgroundColor": "#0f1115"
   }
